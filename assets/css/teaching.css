@@ -1,0 +1,11 @@
+.teaching .box-wrapper {
+	grid-template-columns: repeat(2, minmax(200px, 1fr));
+}
+
+.teaching .box-styled p:first-of-type {
+	margin-bottom: 0;
+}
+
+.teaching .box-styled p + p {
+	padding-top: 0.25rem;
+}
